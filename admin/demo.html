@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tax Invoice</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .invoice-container {
+            width: 800px;
+            margin: 20px auto;
+            border: 1px solid #000;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .header, .section {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            text-transform: uppercase;
+        }
+        .header p {
+            margin: 0;
+            font-size: 12px;
+        }
+        .company-details, .consignee-details, .buyer-details {
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+        .details {
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+        .details table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .details th, .details td {
+            border: 1px solid #000;
+            padding: 5px;
+            text-align: left;
+        }
+        .summary {
+            text-align: right;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+        }
+        .footer p {
+            margin: 5px 0;
+        }
+        .footer .signature {
+            margin-top: 40px;
+            font-size: 12px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="invoice-container">
+        <div class="header">
+            <h1>Tax Invoice</h1>
+            <p>IRN: 242c4a27177de8e90854662b06b94ed3eb35aebc600f</p>
+            <p>Ack No.: 122318154789324 | Ack Date: 11-Sep-23</p>
+        </div>
+
+        <div class="company-details">
+            <p><strong>GLOW LINE THERMO PLASTIC PAINT</strong></p>
+            <p>AT POST YENECHAVANDI, TALUKA GADHINGLAJ, KOLHAPUR</p>
+            <p>GSTIN/UIN: 27FTHPK8890K1ZR | State Name: Maharashtra, Code: 27</p>
+            <p>Email: shubhamkurade63@gmail.com</p>
+        </div>
+
+        <div class="details">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sl No.</th>
+                        <th>Description of Goods</th>
+                        <th>Rate</th>
+                        <th>Quantity</th>
+                        <th>Amount</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>GLOW LINE THERMO PLASTI PAINT PLATINIUM</td>
+                        <td>900.00</td>
+                        <td>40 BAGS</td>
+                        <td>36,000.00</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>CHAINA GLASS BEADE</td>
+                        <td>1,375.00</td>
+                        <td>2 BAGS</td>
+                        <td>2,750.00</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4" style="text-align: right;">Subtotal</td>
+                        <td>38,750.00</td>
+                    </tr>
+                    <tr>
+                        <td colspan="4" style="text-align: right;">IGST 18%</td>
+                        <td>6,975.00</td>
+                    </tr>
+                    <tr>
+                        <td colspan="4" style="text-align: right;"><strong>Total</strong></td>
+                        <td><strong>45,725.00</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+
+        <div class="summary">
+            <p><strong>Amount Chargeable (in words):</strong> INR Forty Five Thousand Seven Hundred Twenty Five Only</p>
+        </div>
+
+        <div class="footer">
+            <p>for GLOW LINE THERMO PLASTIC PAINT</p>
+            <p class="signature">Authorized Signatory</p>
+        </div>
+    </div>
+</body>
+</html>
